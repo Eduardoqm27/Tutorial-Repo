@@ -1,0 +1,44 @@
+taskflow/
+├── pom.xml
+├── src/
+│   └── main/
+│       ├── java/
+│       │   └── com/
+│       │       └── taskflow/
+│       │           ├── model/
+│       │           │   ├── Usuario.java
+│       │           │   ├── Tarefa.java
+│       │           │   ├── RegistroTempo.java
+│       │           │   └── Comentario.java
+│       │           ├── dao/
+│       │           │   ├── ConexaoBD.java
+│       │           │   ├── UsuarioDAO.java
+│       │           │   ├── TarefaDAO.java
+│       │           │   ├── RegistroTempoDAO.java
+│       │           │   └── ComentarioDAO.java
+│       │           ├── controller/
+│       │           │   ├── LoginServlet.java
+│       │           │   ├── TarefaServlet.java
+│       │           │   ├── RelatorioServlet.java
+│       │           │   └── LogoutServlet.java
+│       │           └── util/
+│       │               ├── Validador.java
+│       │               └── FiltroAutenticacao.java
+│       ├── resources/
+│       │   └── db.properties
+│       └── webapp/
+│           ├── css/
+│           │   └── style.css
+│           ├── js/
+│           │   └── script.js
+│           ├── views/
+│           │   ├── login.jsp
+│           │   ├── dashboard.jsp
+│           │   ├── tarefas.jsp
+│           │   ├── novaTarefa.jsp
+│           │   ├── editarTarefa.jsp
+│           │   ├── relatorios.jsp
+│           │   └── perfil.jsp
+│           ├── WEB-INF/
+│           │   └── web.xml
+│           └── index.jsp
